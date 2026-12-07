@@ -1,7 +1,3 @@
-# Digital_Humanities_NHSC501
-Contians project Digital_Humanities_NHSC501 
-IDH 2026 Assignment Projects
-FOR PRANAV, 26MA0016@IITISM.AC.IN, 26MA0016, 
 Mapping and network visualizations
 
 FRA 2006 _Institutional_Structure_Roles_Duties_and_Rights
@@ -12,7 +8,7 @@ FRC Claim 2006 and Complaint Redressal Mechanism Map
 
 This process network follows a claim from submission and local verification through Gram Sabha consideration, sub-divisional review, and district-level decision, then connects recognition to individual and community rights and to stewardship themes such as community forest resources, minor forest produce, management planning, and biodiversity. Appeal and monitoring routes are also represented. Together, the network projects present both an institutional view and a process view of the topic.
 
-Submitted project files
+ project files
 
 Hindi distribution maps:PDF map exports and supporting district-level GeoPackage and CSV data.
 
